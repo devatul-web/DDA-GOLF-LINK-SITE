@@ -5,10 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>DDA Golf Link Flats Dwarka</title>
+<title>Flats for Rent in Dwarka — DDA & Society Flats | All Sectors</title>
+<meta name="description" content="Verified DDA &amp; Society flats for rent across all sectors of Dwarka, Delhi. Same-day visits, no hidden charges. Call or WhatsApp now.">
 
 <link rel="stylesheet"
-href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.33.0/dist/tabler-icons.min.css">
 
 </head>
 <body>
@@ -23,7 +24,7 @@ href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min
   --cream:#F7F9F5;--white:#fff;
   --wa:#25D366;--wa-dark:#128C4A;
 }
-body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
+body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);padding-bottom:64px;}
 
 .topbar{background:var(--green);padding:8px 20px;display:flex;align-items:center;justify-content:space-between;}
 .topbar span{font-size:11px;color:rgba(255,255,255,0.6);}
@@ -36,16 +37,24 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .hero h1{font-family:'Lora',serif;font-size:clamp(26px,6vw,40px);color:#fff;font-weight:600;line-height:1.18;margin-bottom:0.75rem;}
 .hero h1 em{font-style:italic;color:#A8D8B8;}
 .hero-sub{font-size:13.5px;color:rgba(255,255,255,0.68);line-height:1.72;margin-bottom:1.4rem;max-width:430px;}
-.hero-pills{display:flex;flex-direction:column;gap:7px;margin-bottom:1.75rem;}
+.hero-pills{display:flex;flex-direction:column;gap:7px;margin-bottom:1.5rem;}
 .hero-pill{display:flex;align-items:center;gap:9px;font-size:13px;color:rgba(255,255,255,0.88);}
 .hero-pill::before{content:'✓';color:#A8D8B8;font-weight:700;font-size:13px;flex-shrink:0;}
-.rating-row{display:flex;align-items:center;gap:10px;margin-bottom:2.75rem;flex-wrap:wrap;}
+
+/* TYPE CHIPS */
+.type-scroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:1.5rem;margin:0 -1.75rem;padding-left:1.75rem;padding-right:1.75rem;scrollbar-width:none;}
+.type-scroll::-webkit-scrollbar{display:none;}
+.type-chip{flex-shrink:0;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);border:0.5px solid rgba(255,255,255,0.25);color:#fff;font-size:12px;font-weight:500;padding:8px 14px;border-radius:20px;cursor:pointer;transition:background 0.15s;white-space:nowrap;}
+.type-chip:hover,.type-chip.active{background:#fff;color:var(--green);}
+.type-chip i{font-size:14px;}
+
+.rating-row{display:flex;align-items:center;gap:10px;margin-bottom:2.5rem;flex-wrap:wrap;}
 .r-score{font-size:20px;font-weight:600;color:#fff;font-family:'Lora',serif;}
 .r-stars span{color:#F5C518;font-size:13px;}
 .r-count{font-size:12px;color:rgba(255,255,255,0.45);}
 
 /* CTA STACK */
-.cta-stack{display:flex;flex-direction:column;gap:10px;margin-bottom:3.75rem;}
+.cta-stack{display:flex;flex-direction:column;gap:10px;margin-bottom:2.5rem;}
 .btn-wa{padding:15px;background:var(--wa);color:#fff;border:none;border-radius:9px;font-family:'Sora',sans-serif;font-size:14px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;letter-spacing:0.01em;}
 .btn-call{padding:13px;background:#fff;color:var(--green);border:none;border-radius:9px;font-family:'Sora',sans-serif;font-size:13.5px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;}
 .btn-ghost{padding:12px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.35);border-radius:9px;font-family:'Sora',sans-serif;font-size:13px;font-weight:500;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;}
@@ -55,6 +64,27 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .pill{display:inline-flex;align-items:center;gap:5px;background:var(--gl);color:var(--green);font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;padding:4px 11px;border-radius:12px;margin-bottom:0.65rem;}
 .sec-title{font-family:'Lora',serif;font-size:21px;font-weight:600;line-height:1.28;margin-bottom:0.4rem;}
 .sec-sub{font-size:13px;color:var(--muted);line-height:1.72;margin-bottom:1.5rem;}
+
+/* STATS BAR */
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--white);border:0.5px solid var(--border);border-radius:12px;padding:1.1rem 0.5rem;}
+.stat-item{text-align:center;padding:0 4px;}
+.stat-item:not(:last-child){border-right:0.5px solid var(--border);}
+.stat-num{font-family:'Lora',serif;font-size:18px;font-weight:600;color:var(--green);}
+.stat-label{font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;margin-top:2px;line-height:1.3;}
+
+/* PROPERTY TYPE BROWSE (sends WhatsApp, no fake listing data) */
+.browse-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.browse-card{background:var(--white);border:0.5px solid var(--border);border-radius:12px;padding:1.1rem 1rem;cursor:pointer;text-align:left;font-family:'Sora',sans-serif;}
+.browse-card:hover{border-color:var(--green);background:var(--gl);}
+.browse-icon{width:36px;height:36px;background:var(--gl);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--green);font-size:18px;margin-bottom:8px;}
+.browse-card h4{font-size:13px;font-weight:500;margin-bottom:2px;color:var(--ink);}
+.browse-card p{font-size:11px;color:var(--muted);}
+
+/* SECTOR CHIPS */
+.sector-grid{display:flex;flex-wrap:wrap;gap:8px;}
+.sector-chip{background:var(--white);border:0.5px solid var(--border);border-radius:9px;padding:9px 14px;font-size:12.5px;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:6px;}
+.sector-chip:hover{background:var(--gl);border-color:var(--green);}
+.sector-chip i{color:var(--green);font-size:13px;}
 
 /* RENTAL HIGHLIGHT CARDS */
 .rent-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1.25rem;}
@@ -70,6 +100,13 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .pb-icon{color:#A8D8B8;font-size:26px;flex-shrink:0;}
 .pb-text h4{font-size:14px;font-weight:600;color:#fff;margin-bottom:3px;}
 .pb-text p{font-size:12px;color:rgba(255,255,255,0.65);line-height:1.55;}
+
+/* NEARBY AMENITIES */
+.nearby-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.nearby-card{background:var(--white);border:0.5px solid var(--border);border-radius:11px;padding:1rem;display:flex;align-items:flex-start;gap:10px;}
+.nb-icon{min-width:36px;height:36px;background:var(--gl);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--green);font-size:18px;}
+.nearby-card h4{font-size:12.5px;font-weight:500;margin-bottom:2px;}
+.nearby-card p{font-size:11px;color:var(--muted);line-height:1.5;}
 
 /* WHY */
 .why-list{display:flex;flex-direction:column;gap:10px;}
@@ -87,7 +124,7 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .vs-num{min-width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:#fff;flex-shrink:0;}
 .btn-visit-white{padding:13px;background:#fff;color:var(--green);border:none;border-radius:9px;font-family:'Sora',sans-serif;font-size:13.5px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;}
 
-/* AMENITIES */
+/* AMENITIES (society) */
 .amenity-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
 .am{display:flex;align-items:center;gap:9px;background:var(--white);border:0.5px solid var(--border);border-radius:9px;padding:10px 12px;font-size:12.5px;}
 .am i{color:var(--green);font-size:15px;}
@@ -123,10 +160,6 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .trust-row{display:flex;justify-content:center;gap:18px;padding:1rem 0 0.25rem;flex-wrap:wrap;}
 .tb{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);}
 .tb i{color:var(--green);font-size:13px;}
-.success-box{display:none;text-align:center;padding:2rem;background:var(--gl);border-radius:11px;margin-top:1rem;}
-.success-box i{font-size:38px;color:var(--green);display:block;margin-bottom:10px;}
-.success-box h3{font-size:16px;font-weight:500;margin-bottom:5px;color:var(--green);}
-.success-box p{font-size:13px;color:var(--muted);}
 
 /* WA QUICK MESSAGES */
 .wa-quick{padding:0 1.75rem 2rem;}
@@ -143,13 +176,13 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .footer strong{color:rgba(255,255,255,0.6);}
 
 /* WA FAB */
-.wa-fab{position:fixed;bottom:22px;right:20px;z-index:1000;width:56px;height:56px;border-radius:50%;background:var(--wa);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,0.5);}
+.wa-fab{position:fixed;bottom:78px;right:20px;z-index:1000;width:56px;height:56px;border-radius:50%;background:var(--wa);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,0.5);}
 .wa-fab svg{width:30px;height:30px;fill:#fff;}
 .wa-dot{position:absolute;top:2px;right:2px;width:13px;height:13px;border-radius:50%;background:#FF3B30;border:2px solid var(--cream);animation:pulse 1.8s infinite;}
 @keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.3);}}
 
 /* WA POPUP */
-.wa-popup{position:fixed;bottom:90px;right:20px;z-index:999;width:285px;background:#fff;border-radius:14px;border:0.5px solid rgba(0,0,0,0.1);overflow:hidden;transform:scale(0.85) translateY(20px);opacity:0;pointer-events:none;transition:transform 0.22s ease,opacity 0.22s ease;transform-origin:bottom right;}
+.wa-popup{position:fixed;bottom:146px;right:20px;z-index:999;width:285px;background:#fff;border-radius:14px;border:0.5px solid rgba(0,0,0,0.1);overflow:hidden;transform:scale(0.85) translateY(20px);opacity:0;pointer-events:none;transition:transform 0.22s ease,opacity 0.22s ease;transform-origin:bottom right;}
 .wa-popup.open{transform:scale(1) translateY(0);opacity:1;pointer-events:auto;}
 .wa-ph{background:var(--wa);padding:14px 16px;display:flex;align-items:center;gap:10px;}
 .wa-av{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;}
@@ -164,33 +197,55 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 .wa-opt{background:#fff;border:0.5px solid rgba(37,211,102,0.35);border-radius:8px;padding:9px 13px;font-size:12px;color:var(--ink);cursor:pointer;text-align:left;font-family:'Sora',sans-serif;display:flex;align-items:center;gap:8px;transition:background 0.15s;}
 .wa-opt:hover{background:#F0FDF4;}
 .wa-opt i{color:var(--wa);font-size:15px;}
+
+/* STICKY BOTTOM NAV */
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:1001;background:#fff;border-top:0.5px solid var(--border);display:flex;box-shadow:0 -2px 14px rgba(0,0,0,0.06);}
+.bn-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 4px 8px;text-decoration:none;color:var(--muted);font-size:10px;font-weight:500;background:none;border:none;cursor:pointer;font-family:'Sora',sans-serif;}
+.bn-item i{font-size:18px;}
+.bn-item.bn-primary{color:var(--green);}
+.bn-item.bn-wa{color:var(--wa-dark);}
+
+/* GALLERY */
+.gallery-wrap{padding:1.5rem 1.75rem;background:var(--cream);}
+.gallery-wrap h2{font-family:'Lora',serif;font-size:18px;font-weight:600;margin-bottom:12px;}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.gallery-grid img{width:100%;border-radius:10px;height:140px;object-fit:cover;cursor:pointer;background:var(--gl);}
 </style>
 
-<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">DDA Golf Link Dwarka — flats for rent, lead generation page</h2>
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Flats for rent in Dwarka — DDA and Society flats across all sectors, lead generation page</h2>
 
 <!-- TOPBAR -->
 <div class="topbar">
-  <span><i class="ti ti-map-pin" aria-hidden="true" style="font-size:11px;margin-right:3px;"></i> Sector 23B, Dwarka, Delhi 110077</span>
+  <span><i class="ti ti-map-pin" aria-hidden="true" style="font-size:11px;margin-right:3px;"></i> Dwarka, New Delhi 110075</span>
   <a href="tel:+919525872672"><i class="ti ti-phone" aria-hidden="true"></i> +91 95258 72672</a>
 </div>
 
 <!-- HERO -->
 <div class="hero">
   <div class="hero-tag"><i class="ti ti-star-filled" aria-hidden="true" style="font-size:10px;color:#F5C518;"></i> Verified on Google Maps · 4.1 ★ · 1,500+ Reviews</div>
-  <h1>Rent a Flat in Dwarka — <em>Without the Hassle</em></h1>
-  <p class="hero-sub">DDA Golf Link, Sector 23B. Clean gated society, 5 min from metro, genuine listings — no runaround, no fake prices.</p>
+  <h1>Find Your Next Flat <em>Anywhere in Dwarka</em></h1>
+  <p class="hero-sub">DDA flats &amp; Society flats across all sectors of Dwarka — near metro, schools, hospitals &amp; markets. Genuine listings, no runaround, no fake prices.</p>
   <div class="hero-pills">
-    <div class="hero-pill">Flats from ₹8,000/month — 1 BHK</div>
+    <div class="hero-pill">Flats from ₹8,000/month — every sector covered</div>
     <div class="hero-pill">Same-day visit possible, 7 days a week</div>
     <div class="hero-pill">Clear paperwork, no hidden charges</div>
   </div>
+
+  <div class="type-scroll" id="type-scroll">
+    <div class="type-chip" onclick="askType('DDA Flat')"><i class="ti ti-building-community" aria-hidden="true"></i> DDA Flats</div>
+    <div class="type-chip" onclick="askType('Society Flat')"><i class="ti ti-building-skyscraper" aria-hidden="true"></i> Society Flats</div>
+    <div class="type-chip" onclick="askType('1 BHK')"><i class="ti ti-door" aria-hidden="true"></i> 1 BHK</div>
+    <div class="type-chip" onclick="askType('2 BHK')"><i class="ti ti-home" aria-hidden="true"></i> 2 BHK</div>
+    <div class="type-chip" onclick="askType('3 BHK')"><i class="ti ti-building-estate" aria-hidden="true"></i> 3 BHK</div>
+  </div>
+
   <div class="rating-row">
     <span class="r-score">4.1</span>
     <div class="r-stars"><span>★★★★</span><span style="opacity:0.35">★</span></div>
     <span class="r-count">1,506 Google reviews</span>
   </div>
   <div class="cta-stack">
-    <button class="btn-wa" onclick="openWA('Hi%2C+I+came+from+your+website.+I%27m+looking+for+a+flat+on+rent+at+DDA+Golf+Link.+Can+you+share+available+options%3F')">
+    <button class="btn-wa" onclick="openWA('Hi%2C+I+came+from+your+website.+I%27m+looking+for+a+flat+on+rent+in+Dwarka.+Can+you+share+available+options%3F')">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.96 9.96 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm4.406 13.155c-.241-.12-1.425-.703-1.647-.782-.221-.08-.382-.12-.543.121-.16.241-.623.782-.764.943-.14.16-.281.181-.522.06-.241-.12-1.018-.375-1.94-1.197-.716-.639-1.2-1.428-1.34-1.669-.14-.241-.015-.371.105-.491.108-.108.241-.281.362-.422.12-.14.16-.241.241-.402.08-.16.04-.302-.02-.422-.06-.12-.543-1.31-.744-1.794-.196-.471-.395-.407-.543-.414l-.462-.008c-.16 0-.422.06-.643.302-.221.241-.844.825-.844 2.01s.864 2.331.985 2.492c.12.16 1.7 2.595 4.119 3.639.576.248 1.025.396 1.374.507.578.184 1.104.158 1.52.096.464-.069 1.425-.583 1.626-1.146.2-.562.2-1.044.14-1.145-.06-.1-.221-.161-.462-.281z"/></svg>
       WhatsApp — Get Available Flat Details Now
     </button>
@@ -200,43 +255,83 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
     <button class="btn-ghost" onclick="document.getElementById('visit-sec').scrollIntoView({behavior:'smooth'})">
       <i class="ti ti-calendar" aria-hidden="true"></i> Book a Free Site Visit
     </button>
-
-    <div
-    style="padding:20px;background:#f7f9f5;">
-  <h2 style="margin-bottom:12px;">Actual Society Photos</h2>
-
-  <div
-  style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-
-    <img src="images/society1.jpeg"
-      onclick="openImage(this.src)"
-         style="width:100%;border-radius:10px;height:150px;object-fit:cover;cursor:pointer;">
-
-    <img src="images/society2.jpeg"
-      onclick="openImage(this.src)"
-         style="width:100%;border-radius:10px;height:150px;object-fit:cover;cursor:pointer;">
-
-    <img src="images/society3.jpeg"
-      onclick="openImage(this.src)"
-         style="width:100%;border-radius:10px;height:150px;object-fit:cover;cursor:pointer;">
-
-    <img src="images/society4.jpeg"
-      onclick="openImage(this.src)"
-         style="width:100%;border-radius:10px;height:150px;object-fit:cover;cursor:pointer;">
-
-    <img src="images/society5.jpeg"
-      onclick="openImage(this.src)"
-         style="width:100%;border-radius:10px;height:150px;object-fit:cover;cursor:pointer;">
-
-    <img src="images/society6.jpeg"
-      onclick="openImage(this.src)"
-         style="width:100%;border-radius:10px;height:150px;object-fit:cover;cursor:pointer;">
-
+  </div>
 </div>
+
+<!-- STATS BAR -->
+<div class="sec" style="padding-top:1.5rem;padding-bottom:0.5rem;">
+  <div class="stats-bar">
+    <div class="stat-item"><div class="stat-num">29</div><div class="stat-label">Sectors Covered</div></div>
+    <div class="stat-item"><div class="stat-num">4.1★</div><div class="stat-label">Google Rating</div></div>
+    <div class="stat-item"><div class="stat-num">1,500+</div><div class="stat-label">Google Reviews</div></div>
+    <div class="stat-item"><div class="stat-num">2 hr</div><div class="stat-label">Avg. Response</div></div>
+  </div>
+</div>
+
+<!-- BROWSE BY TYPE -->
+<div class="sec">
+  <div class="pill"><i class="ti ti-filter" aria-hidden="true"></i> What Are You Looking For?</div>
+  <div class="sec-title">Tell Us the Type — We'll Send Matches</div>
+  <div class="sec-sub">We update our list daily. Tap a category and we'll WhatsApp you what's actually available right now.</div>
+  <div class="browse-grid">
+    <button class="browse-card" onclick="askType('DDA Flat')">
+      <div class="browse-icon"><i class="ti ti-building-community" aria-hidden="true"></i></div>
+      <h4>DDA Flats</h4>
+      <p>Original DDA-allotted flats</p>
+    </button>
+    <button class="browse-card" onclick="askType('Society Flat')">
+      <div class="browse-icon"><i class="ti ti-building-skyscraper" aria-hidden="true"></i></div>
+      <h4>Society Flats</h4>
+      <p>Private cooperative societies</p>
+    </button>
+    <button class="browse-card" onclick="askType('1 BHK')">
+      <div class="browse-icon"><i class="ti ti-door" aria-hidden="true"></i></div>
+      <h4>1 BHK</h4>
+      <p>For singles &amp; bachelors</p>
+    </button>
+    <button class="browse-card" onclick="askType('2 BHK')">
+      <div class="browse-icon"><i class="ti ti-home" aria-hidden="true"></i></div>
+      <h4>2 BHK</h4>
+      <p>For small families</p>
+    </button>
+    <button class="browse-card" onclick="askType('3 BHK')">
+      <div class="browse-icon"><i class="ti ti-building-estate" aria-hidden="true"></i></div>
+      <h4>3 BHK</h4>
+      <p>For bigger families</p>
+    </button>
+    <button class="browse-card" onclick="askType('Studio / 1RK')">
+      <div class="browse-icon"><i class="ti ti-square" aria-hidden="true"></i></div>
+      <h4>Studio / 1RK</h4>
+      <p>Compact &amp; budget-friendly</p>
+    </button>
+  </div>
+</div>
+
+<!-- EXPLORE DWARKA SECTORS -->
+<div class="sec" style="padding-top:0;">
+  <div class="pill"><i class="ti ti-map-2" aria-hidden="true"></i> Explore Dwarka</div>
+  <div class="sec-title">We Cover Every Sector</div>
+  <div class="sec-sub">Tell us your preferred sector and we'll send matching options on WhatsApp.</div>
+  <div class="sector-grid" id="sector-grid"></div>
+</div>
+
+<!-- NEARBY AMENITIES -->
+<div class="sec" style="padding-top:0;">
+  <div class="pill"><i class="ti ti-compass" aria-hidden="true"></i> Nearby Essentials</div>
+  <div class="sec-title">Flats Close to Everything You Need</div>
+  <div class="sec-sub">Every listing we show you is checked for these — so you don't have to.</div>
+  <div class="nearby-grid">
+    <div class="nearby-card"><div class="nb-icon"><i class="ti ti-train" aria-hidden="true"></i></div><div><h4>Metro Station</h4><p>5–10 min walk to nearest metro on Blue Line / Airport Express</p></div></div>
+    <div class="nearby-card"><div class="nb-icon"><i class="ti ti-school" aria-hidden="true"></i></div><div><h4>Schools</h4><p>DPS, Delhi Public School, GD Goenka &amp; more nearby</p></div></div>
+    <div class="nearby-card"><div class="nb-icon"><i class="ti ti-building-hospital" aria-hidden="true"></i></div><div><h4>Hospitals</h4><p>Venkateshwar, Max &amp; govt. dispensaries within reach</p></div></div>
+    <div class="nearby-card"><div class="nb-icon"><i class="ti ti-shopping-cart" aria-hidden="true"></i></div><div><h4>Markets</h4><p>Sector markets, City Centre Mall &amp; daily essentials close by</p></div></div>
+    <div class="nearby-card"><div class="nb-icon"><i class="ti ti-plane" aria-hidden="true"></i></div><div><h4>Airport</h4><p>IGI Airport 15–25 min via Airport Express Line</p></div></div>
+    <div class="nearby-card"><div class="nb-icon"><i class="ti ti-trees" aria-hidden="true"></i></div><div><h4>Parks &amp; Green Areas</h4><p>Garden, Jheel Park &amp; sector parks for evening walks</p></div></div>
+  </div>
 </div>
 
 <!-- RENTAL SNAPSHOT -->
-<div class="sec">
+<div class="sec" style="padding-top:0;">
   <div class="pill"><i class="ti ti-home" aria-hidden="true"></i> Rental Details</div>
   <div class="sec-title">What You Can Expect</div>
   <div class="sec-sub">Honest numbers. No bait-and-switch pricing.</div>
@@ -249,9 +344,9 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
     </div>
     <div class="rent-card">
       <div class="rc-top"><div class="rc-icon"><i class="ti ti-resize" aria-hidden="true"></i></div></div>
-      <div class="rc-label">Flat Size</div>
-      <div class="rc-value">~360 sqft</div>
-      <div class="rc-note">compact, well-planned</div>
+      <div class="rc-label">Flat Sizes</div>
+      <div class="rc-value">1–4 BHK</div>
+      <div class="rc-note">across all sectors</div>
     </div>
     <div class="rent-card">
       <div class="rc-top"><div class="rc-icon"><i class="ti ti-calendar" aria-hidden="true"></i></div></div>
@@ -269,8 +364,8 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
   <div class="price-banner">
     <div class="pb-icon"><i class="ti ti-train" aria-hidden="true"></i></div>
     <div class="pb-text">
-      <h4>5 Min Walk to Sector-21 Metro</h4>
-      <p>Airport Express Line too — perfect for daily office commuters and frequent flyers.</p>
+      <h4>Most Listings Near a Metro Station</h4>
+      <p>Blue Line &amp; Airport Express Line — perfect for daily office commuters and frequent flyers.</p>
     </div>
   </div>
 </div>
@@ -278,8 +373,8 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 <!-- WHY CHOOSE US -->
 <div class="sec" style="padding-top:0;">
   <div class="pill"><i class="ti ti-shield-check" aria-hidden="true"></i> Why Choose Us</div>
-  <div class="sec-title">We Keep It Simple & Honest</div>
-  <div class="sec-sub">No corporate speak. Just straight answers and a smooth rental process.</div>
+  <div class="sec-title">We Keep It Simple &amp; Honest</div>
+  <div class="sec-sub">No corporate speak. Just straight answers and a smooth rental process — anywhere in Dwarka.</div>
   <div class="why-list">
     <div class="why-item">
       <div class="wi-icon"><i class="ti ti-clock" aria-hidden="true"></i></div>
@@ -291,15 +386,15 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
     </div>
     <div class="why-item">
       <div class="wi-icon"><i class="ti ti-file-check" aria-hidden="true"></i></div>
-      <div><h4>Clean DDA Paperwork</h4><p>All documents are in order. You can verify ownership and agreements before signing anything.</p></div>
+      <div><h4>Clean Paperwork</h4><p>DDA &amp; society documents are verified. You can check ownership and agreements before signing anything.</p></div>
+    </div>
+    <div class="why-item">
+      <div class="wi-icon"><i class="ti ti-map-2" aria-hidden="true"></i></div>
+      <div><h4>Every Sector, One Contact</h4><p>Sector 1 to Sector 29 — one number to call instead of chasing different brokers per area.</p></div>
     </div>
     <div class="why-item">
       <div class="wi-icon"><i class="ti ti-user-check" aria-hidden="true"></i></div>
       <div><h4>No Pressure, Ever</h4><p>Come see the flat, ask every question you have. If it's not right for you, we'll say so ourselves.</p></div>
-    </div>
-    <div class="why-item">
-      <div class="wi-icon"><i class="ti ti-building-community" aria-hidden="true"></i></div>
-      <div><h4>Well-Maintained Gated Society</h4><p>Active RWA, 24/7 security, clean premises. A proper place to live — not just a flat to occupy.</p></div>
     </div>
   </div>
 </div>
@@ -309,32 +404,43 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
   <div class="pill"><i class="ti ti-calendar" aria-hidden="true"></i> Book a Visit</div>
   <div class="visit-box">
     <h3>See It Before You Decide — Always</h3>
-    <p>Don't rent a flat based on photos alone. Come see it in person, at a time that works for you. Zero pressure, completely free.</p>
+    <p>Don't rent a flat based on photos alone. Come see it in person, at a time that works for you — anywhere in Dwarka. Zero pressure, completely free.</p>
     <div class="vsteps">
       <div class="vstep"><span class="vs-num">1</span> WhatsApp or call to pick a time — takes 2 minutes</div>
-      <div class="vstep"><span class="vs-num">2</span> Come to society — Have a look</div>
+      <div class="vstep"><span class="vs-num">2</span> Tell us the sector you prefer — we'll match flats</div>
       <div class="vstep"><span class="vs-num">3</span> Walk through the flat, ask anything you want</div>
       <div class="vstep"><span class="vs-num">4</span> Liked it? We move forward. Not for you? No problem</div>
     </div>
-    <button class="btn-visit-white" onclick="openWA('Hi%2C+I+want+to+book+a+site+visit+for+a+rental+flat+at+DDA+Golf+Link.+When+can+I+come%3F')">
+    <button class="btn-visit-white" onclick="openWA('Hi%2C+I+want+to+book+a+site+visit+for+a+rental+flat+in+Dwarka.+When+can+I+come%3F')">
       <i class="ti ti-calendar" aria-hidden="true"></i> Book My Free Visit on WhatsApp
     </button>
   </div>
 </div>
 
+<!-- GALLERY -->
+<div class="gallery-wrap">
+  <h2>Real Society Photos from Our Listings</h2>
+  <div class="gallery-grid">
+    <img src="images/society1.jpeg" onclick="openImage(this.src)" loading="lazy">
+    <img src="images/society2.jpeg" onclick="openImage(this.src)" loading="lazy">
+    <img src="images/society3.jpeg" onclick="openImage(this.src)" loading="lazy">
+    <img src="images/society4.jpeg" onclick="openImage(this.src)" loading="lazy">
+    <img src="images/society5.jpeg" onclick="openImage(this.src)" loading="lazy">
+    <img src="images/society6.jpeg" onclick="openImage(this.src)" loading="lazy">
+  </div>
+</div>
+
 <!-- AMENITIES -->
-<div class="sec" style="padding-top:0;">
-  <div class="pill"><i class="ti ti-list-check" aria-hidden="true"></i> Society Amenities</div>
-  <div class="sec-title" style="margin-bottom:1rem;">What's Part of the Deal</div>
+<div class="sec" style="padding-top:1rem;">
+  <div class="pill"><i class="ti ti-list-check" aria-hidden="true"></i> Common Society Amenities</div>
+  <div class="sec-title" style="margin-bottom:1rem;">What's Usually Included</div>
   <div class="amenity-grid">
     <div class="am"><i class="ti ti-shield" aria-hidden="true"></i> 24/7 Security</div>
     <div class="am"><i class="ti ti-droplet" aria-hidden="true"></i> Water Supply</div>
     <div class="am"><i class="ti ti-car" aria-hidden="true"></i> Parking Area</div>
-    <div class="am"><i class="ti ti-garden-cart" aria-hidden="true"></i> Green Common Area/Park, Outdoor Gym</div>
+    <div class="am"><i class="ti ti-garden-cart" aria-hidden="true"></i> Green Common Area</div>
     <div class="am"><i class="ti ti-shopping-bag" aria-hidden="true"></i> In-Society Shop</div>
-    <div class="am"><i class="ti ti-door" aria-hidden="true"></i> Separate Entry & Exit</div>
-    <div class="am"><i class="ti ti-garden-cart" aria-hidden="true"></i> Central Cricket Ground</div>
-    <div class="am"><i class="ti ti-garden-cart" aria-hidden="true"></i> Badminton Court</div>
+    <div class="am"><i class="ti ti-door" aria-hidden="true"></i> Separate Entry &amp; Exit</div>
   </div>
 </div>
 
@@ -351,7 +457,7 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
         <div class="rev-stars"><span>★★★★★</span></div>
       </div>
     </div>
-    <div class="rev-text">"Metro is literally a 5-minute walk. I reach my office in Connaught Place in under 40 minutes. For working professionals, this location is hard to beat in Dwarka."</div>
+    <div class="rev-text">"Metro is literally a 5-minute walk. I reach my office in Connaught Place in under 40 minutes. For working professionals, this is hard to beat in Dwarka."</div>
   </div>
 
   <div class="rev-card">
@@ -362,7 +468,7 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
         <div class="rev-stars"><span>★★★★★</span></div>
       </div>
     </div>
-    <div class="rev-text">"Moved here with my family 6 months ago. Society is clean, security takes their job seriously, and the RWA actually responds when you raise issues. Happy we chose this place."</div>
+    <div class="rev-text">"Moved here with my family. Society is clean, security takes their job seriously, and the RWA actually responds when you raise issues. Happy we chose this place."</div>
   </div>
 
   <div class="rev-card">
@@ -373,7 +479,7 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
         <div class="rev-stars"><span>★★★★</span><span style="opacity:0.3">★</span></div>
       </div>
     </div>
-    <div class="rev-text">"Been here 3 years now. The shop inside the society handles daily needs — milk, groceries, everything. For a bachelor or small family, this is genuinely good value in Dwarka."</div>
+    <div class="rev-text">"Been here 3 years now. Shops, schools, everything within walking distance. For a bachelor or small family, this is genuinely good value in Dwarka."</div>
   </div>
 
   <div class="rev-card">
@@ -384,7 +490,7 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
         <div class="rev-stars"><span>★★★★</span><span style="opacity:0.3">★</span></div>
       </div>
     </div>
-    <div class="rev-text">"Gated, clean, well-maintained. At this price point in Sector 23B, I couldn't find anything better. The ambience is calm and the neighbourhood is decent."</div>
+    <div class="rev-text">"Gated, clean, well-maintained. At this price point in Dwarka, I couldn't find anything better. The ambience is calm and the neighbourhood is decent."</div>
   </div>
 </div>
 
@@ -395,7 +501,12 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 
   <div class="faq-item" onclick="toggleFaq(this)">
     <div class="faq-q">What is the monthly rent range? <i class="ti ti-chevron-down" aria-hidden="true"></i></div>
-    <div class="faq-a">Rent starts from around ₹8,000/month and goes up to ₹25,000/month depending on floor, size, furnitures and current availability. WhatsApp us for an up-to-date list of what's available right now.</div>
+    <div class="faq-a">Rent starts from around ₹8,000/month and goes up to ₹25,000+/month depending on sector, floor, size, furnishing and current availability. WhatsApp us for an up-to-date list of what's available right now.</div>
+  </div>
+
+  <div class="faq-item" onclick="toggleFaq(this)">
+    <div class="faq-q">Do you cover all sectors of Dwarka? <i class="ti ti-chevron-down" aria-hidden="true"></i></div>
+    <div class="faq-a">Yes — we cover all sectors of Dwarka, Sector 1 to Sector 29. Tell us your preferred sector and budget on WhatsApp, and we'll let you know what's genuinely available there.</div>
   </div>
 
   <div class="faq-item" onclick="toggleFaq(this)">
@@ -409,13 +520,13 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
   </div>
 
   <div class="faq-item" onclick="toggleFaq(this)">
-    <div class="faq-q">Are these DDA flats? Is ownership clear? <i class="ti ti-chevron-down" aria-hidden="true"></i></div>
-    <div class="faq-a">Yes, these are original DDA-allotted flats. All ownership documents are clear and can be verified during the visit. No legal complications.</div>
+    <div class="faq-q">Is ownership of the flats clear? <i class="ti ti-chevron-down" aria-hidden="true"></i></div>
+    <div class="faq-a">Yes. We only list DDA-allotted and society flats with clear ownership documents. Papers can be verified during the visit — no legal complications.</div>
   </div>
 
   <div class="faq-item" onclick="toggleFaq(this)">
-    <div class="faq-q">Is the society safe for families and women? <i class="ti ti-chevron-down" aria-hidden="true"></i></div>
-    <div class="faq-a">Yes. The society has a gated entry/exit with security present round the clock. Many families and working women already live here. It's a calm, well-established society.</div>
+    <div class="faq-q">Are the societies safe for families and women? <i class="ti ti-chevron-down" aria-hidden="true"></i></div>
+    <div class="faq-a">Yes. Most listings we show are gated, with security present round the clock. Many families and working women already live in these societies.</div>
   </div>
 </div>
 
@@ -423,27 +534,27 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
 <div class="wa-quick">
   <div class="wq-label">💬 Tap to send a WhatsApp message instantly</div>
   <div class="wa-msgs">
-    <button class="wa-msg-btn" onclick="openWA('Hi%2C+I+came+from+your+website.+I%27m+looking+for+a+flat+on+rent+at+DDA+Golf+Link.+Can+you+share+details%3F')">
+    <button class="wa-msg-btn" onclick="openWA('Hi%2C+I+came+from+your+website.+I%27m+looking+for+a+flat+on+rent+in+Dwarka.+Can+you+share+details%3F')">
       <i class="ti ti-message" aria-hidden="true"></i> "Hi, I came from your website. Looking for a rental flat — please share details."
     </button>
-    <button class="wa-msg-btn" onclick="openWA('Hi%2C+I+want+to+book+a+site+visit+for+DDA+Golf+Link.+When+can+I+come%3F')">
+    <button class="wa-msg-btn" onclick="openWA('Hi%2C+I+want+to+book+a+site+visit+in+Dwarka.+When+can+I+come%3F')">
       <i class="ti ti-calendar" aria-hidden="true"></i> "Hi, I want to book a site visit. When can I come?"
     </button>
-    <button class="wa-msg-btn" onclick="openWA('Hi%2C+what+is+the+current+rent+and+deposit+for+a+flat+at+DDA+Golf+Link%3F')">
-      <i class="ti ti-currency-rupee" aria-hidden="true"></i> "Hi, what is the current rent and deposit amount?"
+    <button class="wa-msg-btn" onclick="openWA('Hi%2C+what+is+the+current+rent+and+deposit+range+for+flats+in+Dwarka%3F')">
+      <i class="ti ti-currency-rupee" aria-hidden="true"></i> "Hi, what is the current rent and deposit range?"
     </button>
   </div>
 </div>
 
 <!-- LEAD FORM -->
-<div class="lead-form">
+<div class="lead-form" id="enquiry">
   <div class="sec">
-    
+
     <div class="pill">Quick Enquiry</div>
     <div class="sec-title">Send Us Your Requirement</div>
-    <div class="sec-sub">Fill this in 30 seconds — we’ll call you back within 2 hours.</div>
+    <div class="sec-sub">Fill this in 30 seconds — we'll call you back within 2 hours.</div>
 
-    <!-- ✅ REAL FORM START -->
+    <!-- REAL FORM START -->
     <form action="https://formspree.io/f/mwvyzrwb" method="POST">
 
       <div class="form-row">
@@ -458,14 +569,34 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
         </div>
       </div>
 
-      <div class="fg">
-        <label>I’m Looking For</label>
-        <select name="requirement" required>
-          <option value="">Select...</option>
-          <option>Flat for Rent</option>
-          <option>Want to Book a Site Visit</option>
-          <option>Just checking Availability</option>
-        </select>
+      <div class="form-row">
+        <div class="fg">
+          <label>I'm Looking For</label>
+          <select name="requirement" required>
+            <option value="">Select...</option>
+            <option>Flat for Rent</option>
+            <option>Want to Book a Site Visit</option>
+            <option>Just checking Availability</option>
+          </select>
+        </div>
+
+        <div class="fg">
+          <label>Preferred Sector</label>
+          <select name="sector">
+            <option value="Any Sector / Not Specified">Any Sector</option>
+            <option>Sector 1</option><option>Sector 2</option><option>Sector 3</option>
+            <option>Sector 4</option><option>Sector 5</option><option>Sector 6</option>
+            <option>Sector 7</option><option>Sector 8</option><option>Sector 9</option>
+            <option>Sector 10</option><option>Sector 11</option><option>Sector 12</option>
+            <option>Sector 13</option><option>Sector 14</option><option>Sector 15</option>
+            <option>Sector 16</option><option>Sector 17</option><option>Sector 18</option>
+            <option>Sector 19</option><option>Sector 20</option><option>Sector 21</option>
+            <option>Sector 22</option><option>Sector 23</option><option>Sector 24</option>
+            <option>Sector 25</option><option>Sector 26</option><option>Sector 27</option>
+            <option>Sector 28</option><option>Sector 29</option>
+            <option>Not Sure / Open to Suggestions</option>
+          </select>
+        </div>
       </div>
 
       <div class="fg">
@@ -474,26 +605,51 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
       </div>
 
       <button type="submit" class="submit-btn">
-        Submit — We’ll Call You Back
+        Submit — We'll Call You Back
       </button>
 
     </form>
-    <!-- ✅ REAL FORM END -->
+    <!-- REAL FORM END -->
 
     <div class="trust-row">
-      <div>2-hr callback</div>
-      <div>No spam</div>
-      <div>No pressure calls</div>
+      <div class="tb"><i class="ti ti-clock" aria-hidden="true"></i> 2-hr callback</div>
+      <div class="tb"><i class="ti ti-shield-check" aria-hidden="true"></i> No spam</div>
+      <div class="tb"><i class="ti ti-phone-off" aria-hidden="true"></i> No pressure calls</div>
     </div>
 
   </div>
 </div>
 
+<!-- MAP -->
+<div style="padding:20px;">
+  <h2 style="margin-bottom:10px;">Location</h2>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.206407442251!2d77.04047857407231!3d28.563563987211804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1b974549c811%3A0x98716ddbcc8a19c2!2sDDA%20Golf%20Link!5e0!3m2!1sen!2sin!4v1778673201395!5m2!1sen!2sin"
+    width="100%"
+    height="300"
+    style="border:0;border-radius:10px;"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</div>
+
 <!-- FOOTER -->
 <div class="footer">
   <a href="tel:+919525872672">+91 95258 72672</a>
-  <p><strong>DDA Golf Link</strong> · Khera Colony, Sector 23B, Dwarka, Delhi 110077</p>
+  <p><strong>Serving All Sectors of Dwarka</strong> · New Delhi 110075</p>
   <p>Mon–Sun · 9 AM – 7 PM · <strong>4.1 ★ on Google</strong> · 1,500+ reviews</p>
+</div>
+
+<div style="text-align:center;font-size:12px;color:#888;padding:15px 15px 80px;">
+  © 2026 Dwarka Flats — All Sectors
+  <br>
+  <span style="opacity:1.5;">Designed &amp; Managed by Atul</span>
+</div>
+
+<!-- IMAGE VIEWER -->
+<div id="imgViewer" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);justify-content:center;align-items:center;z-index:9999;">
+  <span onclick="closeImage()" style="position:absolute;top:20px;right:25px;font-size:30px;color:white;cursor:pointer;">✕</span>
+  <img id="fullImg" style="max-width:90%;max-height:85%;">
 </div>
 
 <!-- WA FAB -->
@@ -509,30 +665,37 @@ body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--ink);}
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.96 9.96 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm4.406 13.155c-.241-.12-1.425-.703-1.647-.782-.221-.08-.382-.12-.543.121-.16.241-.623.782-.764.943-.14.16-.281.181-.522.06-.241-.12-1.018-.375-1.94-1.197-.716-.639-1.2-1.428-1.34-1.669-.14-.241-.015-.371.105-.491.108-.108.241-.281.362-.422.12-.14.16-.241.241-.402.08-.16.04-.302-.02-.422-.06-.12-.543-1.31-.744-1.794-.196-.471-.395-.407-.543-.414l-.462-.008c-.16 0-.422.06-.643.302-.221.241-.844.825-.844 2.01s.864 2.331.985 2.492c.12.16 1.7 2.595 4.119 3.639.576.248 1.025.396 1.374.507.578.184 1.104.158 1.52.096.464-.069 1.425-.583 1.626-1.146.2-.562.2-1.044.14-1.145-.06-.1-.221-.161-.462-.281z"/></svg>
     </div>
     <div class="wa-ph-text">
-      <h4>DDA Golf Link Rentals</h4>
+      <h4>Dwarka Flats — Rentals</h4>
       <p>🟢 Online now · Replies instantly</p>
     </div>
     <button class="wa-close-btn" onclick="closePopup()" aria-label="Close">×</button>
   </div>
   <div class="wa-bg">
     <div class="wa-bubble">
-      👋 Hi! Looking for a rental flat in Dwarka?<br><br>We have options available at DDA Golf Link right now. Tap below to get details or book a visit.
+      👋 Hi! Looking for a rental flat in Dwarka?<br><br>We have options available across all sectors. Tap below to get details or book a visit.
       <div class="ts">Just now</div>
     </div>
     <div class="wa-opts">
-      <button class="wa-opt" onclick="openWA('Hi%2C+I+am+here+for+DDA+Golf+Link+rental+enquiry.+Please+share+available+flats.')">
+      <button class="wa-opt" onclick="openWA('Hi%2C+I+am+looking+for+a+rental+flat+in+Dwarka.+Please+share+available+options.')">
         <i class="ti ti-home" aria-hidden="true"></i> Show me available flats
       </button>
-      <button class="wa-opt" onclick="openWA('Hi%2C+I+want+to+book+a+site+visit+at+DDA+Golf+Link.')">
+      <button class="wa-opt" onclick="openWA('Hi%2C+I+want+to+book+a+site+visit+in+Dwarka.')">
         <i class="ti ti-calendar" aria-hidden="true"></i> Book a site visit
       </button>
-      <button class="wa-opt" onclick="openWA('Hi%2C+what+is+the+rent+and+deposit+at+DDA+Golf+Link%3F')">
-        <i class="ti ti-currency-rupee" aria-hidden="true"></i> Ask about rent & deposit
+      <button class="wa-opt" onclick="openWA('Hi%2C+what+is+the+rent+and+deposit+range+in+Dwarka%3F')">
+        <i class="ti ti-currency-rupee" aria-hidden="true"></i> Ask about rent &amp; deposit
       </button>
     </div>
   </div>
 </div>
 
+<!-- STICKY BOTTOM NAV -->
+<div class="bottom-nav">
+  <a class="bn-item" href="#enquiry"><i class="ti ti-clipboard-list" aria-hidden="true"></i> Enquire</a>
+  <a class="bn-item bn-primary" href="tel:+919525872672"><i class="ti ti-phone" aria-hidden="true"></i> Call</a>
+  <button class="bn-item bn-wa" onclick="openWA('Hi%2C+I+am+here+for+a+Dwarka+flat+enquiry.')"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp</button>
+  <button class="bn-item" onclick="document.getElementById('visit-sec').scrollIntoView({behavior:'smooth'})"><i class="ti ti-calendar" aria-hidden="true"></i> Visit</button>
+</div>
 
 <script>
 const WA_NUM='919525872672';
@@ -540,91 +703,43 @@ const WA_NUM='919525872672';
 function openWA(msg){
   window.open('https://wa.me/'+WA_NUM+'?text='+msg,'_blank');
 }
-
 function togglePopup(){
   document.getElementById('wa-popup').classList.toggle('open');
 }
-
 function closePopup(){
   document.getElementById('wa-popup').classList.remove('open');
 }
-
 function toggleFaq(el){
   el.classList.toggle('open');
 }
-
-// WhatsApp popup delay
 setTimeout(()=>{
   document.getElementById('wa-popup').classList.add('open');
 },6000);
 
-// 🔥 IMAGE OPEN
 function openImage(src){
   document.getElementById("imgViewer").style.display = "flex";
   document.getElementById("fullImg").src = src;
 }
-
-// 🔥 IMAGE CLOSE
 function closeImage(){
   document.getElementById("imgViewer").style.display = "none";
 }
 
-// FORM
-function submitLead(){
-  const n=document.getElementById('f-name').value.trim();
-  const p=document.getElementById('f-phone').value.trim();
-  const t=document.getElementById('f-type').value;
-
-  if(!n||!p||!t){
-    alert('Please fill your name, phone, and requirement.');
-    return;
-  }
-
-  document.getElementById('form-inner').style.display='none';
-  document.getElementById('success-box').style.display='block';
+function askType(type){
+  const msg = encodeURIComponent('Hi, I am looking for a '+type+' on rent in Dwarka. Please share available options.');
+  openWA(msg);
 }
+
+/* All 29 real sectors of Dwarka sub-city. Remove any you don't actually serve. */
+const SECTORS = Array.from({length:29}, (_,i)=> 'Sector '+(i+1));
+const sectorGrid = document.getElementById('sector-grid');
+SECTORS.forEach(s=>{
+  const chip = document.createElement('div');
+  chip.className = 'sector-chip';
+  chip.innerHTML = `<i class="ti ti-map-pin" aria-hidden="true"></i> ${s}`;
+  chip.onclick = ()=> openWA(encodeURIComponent('Hi, I am looking for a rental flat in '+s+', Dwarka. Please share available options.'));
+  sectorGrid.appendChild(chip);
+});
+
 </script>
-    <div style="padding:20px;">
-  <h2 style="margin-bottom:10px;">Location</h2>
-
-  <!-- Google Map Embed -->
-  <iframe 
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.206407442251!2d77.04047857407231!3d28.563563987211804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1b974549c811%3A0x98716ddbcc8a19c2!2sDDA%20Golf%20Link!5e0!3m2!1sen!2sin!4v1778673201395!5m2!1sen!2sin"
-    width="100%" 
-    height="300" 
-    style="border:0;border-radius:10px;" 
-    allowfullscreen="" 
-    loading="lazy">
-  </iframe>
-      
-</div>
-<div style="text-align:center;font-size:12px;color:#888;padding:15px;">
-  © 2026 DDA Golf Link Dwarka  
-  <br>
-  <span style="opacity:1.5;">Designed & Managed by Atul</span>
-</div>
-<div id="imgViewer" style="
-display:none;
-position:fixed;
-top:0;left:0;
-width:100%;height:100%;
-background:rgba(0,0,0,0.95);
-justify-content:center;
-align-items:center;
-z-index:9999;
-">
-
-  <span onclick="closeImage()" style="
-  position:absolute;
-  top:20px;
-  right:25px;
-  font-size:30px;
-  color:white;
-  cursor:pointer;">
-  ✕
-  </span>
-
-  <img id="fullImg" style="max-width:90%;max-height:85%;">
-</div>
 </body>
 </html>
